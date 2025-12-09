@@ -1,0 +1,5 @@
+Abderrahim Houassi
+var age
+age = 20
+while(age < 30){
+}
